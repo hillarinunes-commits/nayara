@@ -5,4 +5,4 @@
 ​​👩‍❤️‍👨​- Tenho um casal de filhos.  
 ​​🐕​- Adoro animais.  
 ​​👧​- Sou influência digital.  
-![](img width="426" height="320" alt="image" src="https://github.com/user-attachments/assets/1d352295-b55d-4818-9b6d-7ced409819e1")
+![](https://media.tenor.com/CkcpJVNajB0AAAAC/sabrina-carpenter-sabrina.gif)
