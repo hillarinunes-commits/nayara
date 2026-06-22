@@ -1,4 +1,4 @@
-# nayara
+
 👤​- Olá sou a Nayara / tenho 35 anos.  
 🗯️- ​Eu trabalho com a profição de advocacia, e atuo nessa areá a 5 anos.  
 ​📕​- Eu sou apaixonada por leituras.  
